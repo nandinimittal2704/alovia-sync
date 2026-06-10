@@ -1,0 +1,198 @@
+{
+  "rewardedSessions": [
+    "session-clientA-1781092179492",
+    "session-clientB-1781092186654",
+    "session-clientA-1781092293871"
+  ],
+  "sessions": [
+    {
+      "sessionId": "session-clientA-1781092179492",
+      "clientId": "clientA",
+      "studentId": "student-001",
+      "targetDuration": 6,
+      "startedAt": "2026-06-10T11:49:39.492Z",
+      "status": "success",
+      "lamportClock": 2,
+      "completedAt": "2026-06-10T11:49:46.040Z"
+    },
+    {
+      "sessionId": "session-clientB-1781092186654",
+      "clientId": "clientB",
+      "studentId": "student-001",
+      "targetDuration": 6,
+      "startedAt": "2026-06-10T11:49:46.654Z",
+      "status": "success",
+      "lamportClock": 2,
+      "completedAt": "2026-06-10T11:49:52.681Z"
+    },
+    {
+      "sessionId": "session-clientA-1781092293871",
+      "clientId": "clientA",
+      "studentId": "student-001",
+      "targetDuration": 6,
+      "startedAt": "2026-06-10T11:51:33.871Z",
+      "status": "success",
+      "lamportClock": 11,
+      "completedAt": "2026-06-10T11:51:39.890Z"
+    }
+  ],
+  "subjects": [
+    {
+      "subjectId": "sub-math",
+      "title": "Mathematics",
+      "progress": 0,
+      "chapters": [
+        {
+          "chapterId": "ch-math-calc",
+          "subjectId": "sub-math",
+          "title": "Calculus",
+          "progress": 0,
+          "tasks": [
+            {
+              "taskId": "task-math-calc-1",
+              "subjectId": "sub-math",
+              "chapterId": "ch-math-calc",
+              "title": "Limits & Continuity",
+              "status": "in_progress",
+              "lamportClock": 5,
+              "updatedAt": "2026-06-10T11:50:36.870Z"
+            },
+            {
+              "taskId": "task-math-calc-2",
+              "subjectId": "sub-math",
+              "chapterId": "ch-math-calc",
+              "title": "Derivatives",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            },
+            {
+              "taskId": "task-math-calc-3",
+              "subjectId": "sub-math",
+              "chapterId": "ch-math-calc",
+              "title": "Integrals",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            }
+          ]
+        },
+        {
+          "chapterId": "ch-math-alg",
+          "subjectId": "sub-math",
+          "title": "Linear Algebra",
+          "progress": 0,
+          "tasks": [
+            {
+              "taskId": "task-math-alg-1",
+              "subjectId": "sub-math",
+              "chapterId": "ch-math-alg",
+              "title": "Linear Equations",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            },
+            {
+              "taskId": "task-math-alg-2",
+              "subjectId": "sub-math",
+              "chapterId": "ch-math-alg",
+              "title": "Matrices & Determinants",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            },
+            {
+              "taskId": "task-math-alg-3",
+              "subjectId": "sub-math",
+              "chapterId": "ch-math-alg",
+              "title": "Vector Spaces",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectId": "sub-cs",
+      "title": "Computer Science",
+      "progress": 0,
+      "chapters": [
+        {
+          "chapterId": "ch-cs-algo",
+          "subjectId": "sub-cs",
+          "title": "Algorithms",
+          "progress": 0,
+          "tasks": [
+            {
+              "taskId": "task-cs-algo-1",
+              "subjectId": "sub-cs",
+              "chapterId": "ch-cs-algo",
+              "title": "Sorting & Searching",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            },
+            {
+              "taskId": "task-cs-algo-2",
+              "subjectId": "sub-cs",
+              "chapterId": "ch-cs-algo",
+              "title": "Graph Algorithms",
+              "status": "not_started",
+              "updatedAt": "2026-06-10T11:48:17.608Z",
+              "lamportClock": 0
+            },
+            {
+              "taskId": "task-cs-algo-3",
+              "subjectId": "sub-cs",
+              "chapterId": "ch-cs-algo",
+              "title": "Dynamic Programming",
+              "status": "not_started",
+              "updatedAt": "2026-06-10T11:48:17.608Z",
+              "lamportClock": 0
+            }
+          ]
+        },
+        {
+          "chapterId": "ch-cs-db",
+          "subjectId": "sub-cs",
+          "title": "Databases",
+          "progress": 0,
+          "tasks": [
+            {
+              "taskId": "task-cs-db-1",
+              "subjectId": "sub-cs",
+              "chapterId": "ch-cs-db",
+              "title": "SQL Queries",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            },
+            {
+              "taskId": "task-cs-db-2",
+              "subjectId": "sub-cs",
+              "chapterId": "ch-cs-db",
+              "title": "Normalization (1NF-3NF)",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            },
+            {
+              "taskId": "task-cs-db-3",
+              "subjectId": "sub-cs",
+              "chapterId": "ch-cs-db",
+              "title": "Indexes & Query Optimization",
+              "status": "not_started",
+              "lamportClock": 0,
+              "updatedAt": "2026-06-10T11:48:17.608Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coins": 150,
+  "streak": 3,
+  "serverLamportClock": 12
+}

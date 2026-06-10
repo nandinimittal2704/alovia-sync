@@ -1,0 +1,14 @@
+{
+  "name": "alcovia-sync-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "start:client": "npm run --prefix client web",
+    "start:server": "npm run --prefix server dev",
+    "install:all": "npm install"
+  }
+}

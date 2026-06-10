@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Alcovia Sync Client",
+    "slug": "alcovia-sync-client",
+    "version": "1.0.0",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
